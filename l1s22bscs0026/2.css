@@ -1,0 +1,185 @@
+body {
+  font-family: 'Martel Sans', 'Times New Roman', Times, serif;
+  overflow: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.backgroundimage {
+  background-image: url('1bag.jpg');
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: blur(5px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.but {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  text-align: center;
+}
+
+.forms input {
+  padding: 10px 100px 10px 0;
+  margin: 10px;
+  background-color: transparent;
+  font-size: large;
+  margin-top: 10px;
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+.submit input {
+  padding: 10px 20px;
+  font-size: large;
+  position: relative;
+  left: 30px;
+  background-color: transparent;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 20px;
+
+}
+
+label {
+  font-size: x-large;
+}
+
+.f1 {
+  animation-duration: 2s;
+  animation-name: leftslide;
+}
+
+@keyframes leftslide {
+  from {
+      translate: 150vh 0;
+      scale: 300% 3;
+  }
+  to {
+      translate: 0 0;
+      scale: 100% 1;
+  }
+}
+
+.f2 {
+  animation-duration: 2s;
+  animation-name: rightslide;
+}
+
+@keyframes rightslide {
+  from {
+      translate: -150vh 0;
+      scale: 300% 3;
+  }
+  to {
+      translate: 0 0;
+      scale: 100% 1;
+  }
+}
+
+.f3 {
+  animation-duration: 2s;
+  animation-name: downslide;
+}
+
+@keyframes downslide {
+  from {
+      translate: 0 150vh;
+      scale: 300% 3;
+  }
+  to {
+      translate: 0 0;
+      scale: 100% 1;
+  }
+}
+
+button {
+  padding: 10px 20px;
+  font-size: large;
+  background-color: transparent;
+  position: relative;
+  bottom: 400px;
+  left: 500px;
+  color: rgba(255, 255, 255, 0.717);
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.f4 {
+  animation-duration: 2s;
+  animation-name: upslide;
+}
+
+@keyframes upslide {
+  from {
+      translate: 0 -150vh;
+      scale: 300% 3;
+  }
+  to {
+      translate: 0 0;
+      scale: 100% 1;
+  }
+}
+
+button:hover {
+  border-style: groove;
+  font-size: x-large;
+}
+
+.f3 input:hover {
+  border-radius: 10px;
+}
+
+.page3forms form input {
+  display: grid;
+}
+
+form label {
+  position: absolute;
+  right: 400px;
+  white-space: nowrap;
+}
+
+.p3f6 {
+  position: relative;
+  left: 90px;
+  margin-top: 20px;
+}
+
+.ff label {
+  position: relative;
+  left: 0;
+}
+
+.f9 button {
+  position: relative;
+  bottom: 500px;
+  right: 100px;
+  border-radius: 20px;
+}
+.logoimage img{
+  width: 160px;
+  position: relative;
+  left: 80px;
+  top: 10px;
+  animation-duration: 2s;
+  animation-name: rightslide;
+}
